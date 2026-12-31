@@ -1,0 +1,834 @@
+{
+  "generatedAt": "2026-12-24T07:10:43.804055+00:00",
+  "refreshState": "ok",
+  "events": [
+    {
+      "uid": "bls:jolts:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "title": "JOLTS",
+      "date": "2027-01-05",
+      "timeTW": "23:00",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-11",
+      "officialReferencePeriod": "2026-11",
+      "expectedReferencePeriod": "2026-11"
+    },
+    {
+      "uid": "bls:employment:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-01-08",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12"
+    },
+    {
+      "uid": "bls:cpi:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-01-13",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2026-12",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:real_earnings:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "title": "實質薪資",
+      "date": "2027-01-13",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12"
+    },
+    {
+      "uid": "bls:ppi:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-01-14",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2026-12",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:import_export:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "title": "進出口物價",
+      "date": "2027-01-15",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12"
+    },
+    {
+      "uid": "bea:pce:2027-01",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-01-28",
+      "timeTW": "21:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:eci:2027-01",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "title": "ECI",
+      "date": "2027-01-29",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-Q4",
+      "officialReferencePeriod": "2026-Q4",
+      "expectedReferencePeriod": "2026-Q4"
+    },
+    {
+      "uid": "bls:jolts:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+      "title": "JOLTS",
+      "date": "2027-02-02",
+      "timeTW": "23:00",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2026-12",
+      "officialReferencePeriod": "2026-12",
+      "expectedReferencePeriod": "2026-12"
+    },
+    {
+      "uid": "bls:employment:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-02-05",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01"
+    },
+    {
+      "uid": "bls:cpi:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-02-11",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-01",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:real_earnings:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+      "title": "實質薪資",
+      "date": "2027-02-11",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01"
+    },
+    {
+      "uid": "bls:ppi:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-02-12",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-01",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:import_export:2027-02",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/02_sched_list.htm",
+      "title": "進出口物價",
+      "date": "2027-02-17",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01"
+    },
+    {
+      "uid": "bea:pce:2027-02",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-02-25",
+      "timeTW": "21:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-03-05",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-02",
+      "officialReferencePeriod": "2027-02",
+      "expectedReferencePeriod": "2027-02"
+    },
+    {
+      "uid": "bls:jolts:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+      "title": "JOLTS",
+      "date": "2027-03-09",
+      "timeTW": "23:00",
+      "status": "identity_conflict_recheck",
+      "referencePeriod": "2027-01",
+      "officialReferencePeriod": "2027-01",
+      "expectedReferencePeriod": "2027-01",
+      "conflict": {
+        "uid": "bls:jolts:2027-03",
+        "source": "BLS",
+        "sourceUrl": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+        "title": "JOLTS",
+        "date": "2027-03-30",
+        "timeTW": "22:00",
+        "status": "reference_period_recheck",
+        "referencePeriod": "2027-02",
+        "officialReferencePeriod": "2027-02",
+        "expectedReferencePeriod": "2027-01"
+      }
+    },
+    {
+      "uid": "bls:cpi:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-03-10",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-02",
+      "officialReferencePeriod": "2027-02",
+      "expectedReferencePeriod": "2027-02",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-02",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:real_earnings:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+      "title": "實質薪資",
+      "date": "2027-03-10",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-02",
+      "officialReferencePeriod": "2027-02",
+      "expectedReferencePeriod": "2027-02"
+    },
+    {
+      "uid": "bls:ppi:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-03-12",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-02",
+      "officialReferencePeriod": "2027-02",
+      "expectedReferencePeriod": "2027-02",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-02",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:import_export:2027-03",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/03_sched_list.htm",
+      "title": "進出口物價",
+      "date": "2027-03-17",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-02",
+      "officialReferencePeriod": "2027-02",
+      "expectedReferencePeriod": "2027-02"
+    },
+    {
+      "uid": "bea:pce:2027-03",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-03-31",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-04",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-04-02",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-03",
+      "officialReferencePeriod": "2027-03",
+      "expectedReferencePeriod": "2027-03"
+    },
+    {
+      "uid": "bls:cpi:2027-04",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-04-13",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-03",
+      "officialReferencePeriod": "2027-03",
+      "expectedReferencePeriod": "2027-03",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-03",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-04",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-04-14",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-03",
+      "officialReferencePeriod": "2027-03",
+      "expectedReferencePeriod": "2027-03",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-03",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-04",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-04-29",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-05",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-05-07",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-04",
+      "officialReferencePeriod": "2027-04",
+      "expectedReferencePeriod": "2027-04"
+    },
+    {
+      "uid": "bls:cpi:2027-05",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-05-12",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-04",
+      "officialReferencePeriod": "2027-04",
+      "expectedReferencePeriod": "2027-04",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-04",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-05",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-05-13",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-04",
+      "officialReferencePeriod": "2027-04",
+      "expectedReferencePeriod": "2027-04",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-04",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-05",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-05-27",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-06",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-06-04",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-05",
+      "officialReferencePeriod": "2027-05",
+      "expectedReferencePeriod": "2027-05"
+    },
+    {
+      "uid": "bls:cpi:2027-06",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-06-10",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-05",
+      "officialReferencePeriod": "2027-05",
+      "expectedReferencePeriod": "2027-05",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-05",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-06",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-06-11",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-05",
+      "officialReferencePeriod": "2027-05",
+      "expectedReferencePeriod": "2027-05",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-05",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-06",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-06-25",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-07",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-07-02",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-06",
+      "officialReferencePeriod": "2027-06",
+      "expectedReferencePeriod": "2027-06"
+    },
+    {
+      "uid": "bls:cpi:2027-07",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-07-14",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-06",
+      "officialReferencePeriod": "2027-06",
+      "expectedReferencePeriod": "2027-06",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-06",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-07",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-07-15",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-06",
+      "officialReferencePeriod": "2027-06",
+      "expectedReferencePeriod": "2027-06",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-06",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-07",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-07-29",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-08",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-08-06",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-07",
+      "officialReferencePeriod": "2027-07",
+      "expectedReferencePeriod": "2027-07"
+    },
+    {
+      "uid": "bls:ppi:2027-08",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-08-10",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-07",
+      "officialReferencePeriod": "2027-07",
+      "expectedReferencePeriod": "2027-07",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-07",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:cpi:2027-08",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-08-11",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-07",
+      "officialReferencePeriod": "2027-07",
+      "expectedReferencePeriod": "2027-07",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-07",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-08",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-08-25",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-09",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-09-03",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-08",
+      "officialReferencePeriod": "2027-08",
+      "expectedReferencePeriod": "2027-08"
+    },
+    {
+      "uid": "bls:ppi:2027-09",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-09-10",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-08",
+      "officialReferencePeriod": "2027-08",
+      "expectedReferencePeriod": "2027-08",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-08",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:cpi:2027-09",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-09-14",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-08",
+      "officialReferencePeriod": "2027-08",
+      "expectedReferencePeriod": "2027-08",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-08",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-09",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-09-30",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-10",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-10-08",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-09",
+      "officialReferencePeriod": "2027-09",
+      "expectedReferencePeriod": "2027-09"
+    },
+    {
+      "uid": "bls:cpi:2027-10",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-10-14",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-09",
+      "officialReferencePeriod": "2027-09",
+      "expectedReferencePeriod": "2027-09",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-09",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-10",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-10-15",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-09",
+      "officialReferencePeriod": "2027-09",
+      "expectedReferencePeriod": "2027-09",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-09",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-10",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-10-28",
+      "timeTW": "20:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-11",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-11-05",
+      "timeTW": "20:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-10",
+      "officialReferencePeriod": "2027-10",
+      "expectedReferencePeriod": "2027-10"
+    },
+    {
+      "uid": "bls:cpi:2027-11",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-11-10",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-10",
+      "officialReferencePeriod": "2027-10",
+      "expectedReferencePeriod": "2027-10",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-10",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-11",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-11-12",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-10",
+      "officialReferencePeriod": "2027-10",
+      "expectedReferencePeriod": "2027-10",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-10",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-11",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-11-24",
+      "timeTW": "21:30",
+      "status": "official_feed_proposed"
+    },
+    {
+      "uid": "bls:employment:2027-12",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "title": "非農就業",
+      "date": "2027-12-03",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-11",
+      "officialReferencePeriod": "2027-11",
+      "expectedReferencePeriod": "2027-11"
+    },
+    {
+      "uid": "bls:cpi:2027-12",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CPI",
+      "date": "2027-12-10",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-11",
+      "officialReferencePeriod": "2027-11",
+      "expectedReferencePeriod": "2027-11",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "CPI",
+        "referencePeriod": "2027-11",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bls:ppi:2027-12",
+      "source": "BLS",
+      "sourceUrl": "https://www.bls.gov/schedule/news_release/ppi.htm",
+      "title": "PPI",
+      "date": "2027-12-15",
+      "timeTW": "21:30",
+      "status": "official_bls_published_schedule_verified",
+      "referencePeriod": "2027-11",
+      "officialReferencePeriod": "2027-11",
+      "expectedReferencePeriod": "2027-11",
+      "identity": {
+        "officialPublisher": "BLS",
+        "series": "PPI",
+        "referencePeriod": "2027-11",
+        "releaseType": "monthly_first_release"
+      }
+    },
+    {
+      "uid": "bea:pce:2027-12",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
+      "title": "PCE",
+      "date": "2027-12-22",
+      "timeTW": "21:30",
+      "status": "official_feed_proposed"
+    }
+  ],
+  "sources": [
+    {
+      "name": "BLS",
+      "state": "ok",
+      "url": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "BEA",
+      "state": "ok",
+      "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics"
+    }
+  ]
+}
